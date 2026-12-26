@@ -1,0 +1,21 @@
+{
+  "name": "python/cpython",
+  "upstream": "https://github.com/python/cpython.git",
+  "branch": "main",
+  "updated_utc": "2026-12-26T18:50:54Z",
+  "commit_count": 134999,
+  "commits_ported_this_run": 7,
+  "sha1_tip": "88ae6988e1add968d25c036896c6ce37ca3fa2ad",
+  "sha256_tip": "ab0eebf9b2e3db2c2d739edccf6ab8a76464529632ec6de462d61a4f56800209",
+  "blake3_tip": "xwrgab4qnbyj59m7fb4gy1kg8vh69e0zsvjdqkf8a6x5bybfw7f1",
+  "fetch_s": 1.072,
+  "bridge_s": 1.171,
+  "verify_s": 51.502,
+  "parity_verified": true,
+  "index_fetch_verified": true,
+  "bundle": {
+    "file": "cpython-sha256.bundle",
+    "bytes": 704577819,
+    "sha256": "d06b37a349aa0499ea3c2f232d806a3e0f86857d70e853dfc6a4b85403a8b61d"
+  }
+}
